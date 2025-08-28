@@ -1,0 +1,19 @@
+.box{
+    /* height: 400px; */
+    /* width: 400px; */
+    background-color: rgb(181, 81, 81);
+    color: white;
+   
+    
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    background-color: black;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
